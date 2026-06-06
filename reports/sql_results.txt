@@ -1,0 +1,203 @@
+=================================================================
+  SUPERSTORE ANALYTICS - SQL QUERY RESULTS
+=================================================================
+
+=================================================================
+  Q1 - OVERALL KPI SUMMARY
+=================================================================
+ total_orders  total_customers  total_revenue  total_profit  overall_margin_pct  avg_discount_pct  profitable_orders  loss_orders
+         5009              793   2,297,200.86    286,397.02               12.47             15.62               8058         1936
+
+  [1 rows]
+
+=================================================================
+  Q2 - TOP 10 PROFITABLE PRODUCTS
+=================================================================
+                                                               product_name sub_category        category  total_sales  total_profit  profit_margin_pct  units_sold
+                                      Canon imageCLASS 2200 Advanced Copier      Copiers      Technology    61,599.82     25,199.93              40.91       20.00
+Fellowes PB500 Electric Punch Plastic Comb Binding Machine with Manual Bind      Binders Office Supplies    27,453.38      7,753.04              28.24       31.00
+                                       Hewlett Packard LaserJet 3310 Copier      Copiers      Technology    18,839.69      6,983.88              37.07       38.00
+                                         Canon PC1060 Personal Laser Copier      Copiers      Technology    11,619.83      4,570.93              39.34       19.00
+                  HP Designjet T520 Inkjet Large Format Printer - 24" Color     Machines      Technology    18,374.90      4,094.98              22.29       12.00
+                                          Ativa V4110MDD Micro-Cut Shredder     Machines      Technology     7,699.89      3,772.95              49.00       11.00
+                           3D Systems Cube Printer, 2nd Generation, Magenta     Machines      Technology    14,299.89      3,717.97              26.00       11.00
+                 Plantronics Savi W720 Multi-Device Wireless Headset System  Accessories      Technology     9,367.29      3,696.28              39.46       24.00
+                                       Ibico EPK-21 Electric Binding System      Binders Office Supplies    15,875.92      3,345.28              21.07       13.00
+                                          Zebra ZM400 Thermal Label Printer     Machines      Technology     6,965.70      3,343.54              48.00        6.00
+
+  [10 rows]
+
+=================================================================
+  Q3 - TOP 10 LOSS-MAKING PRODUCTS
+=================================================================
+                                                     product_name sub_category        category  total_sales  total_profit  profit_margin_pct  avg_discount_pct
+                        Cubify CubeX 3D Printer Double Head Print     Machines      Technology    11,099.96     -8,879.97             -80.00             53.33
+                        Lexmark MX611dhe Monochrome Laser Printer     Machines      Technology    16,829.90     -4,589.97             -27.27             40.00
+                        Cubify CubeX 3D Printer Triple Head Print     Machines      Technology     7,999.98     -3,839.99             -48.00             50.00
+         Chromcraft Bull-Nose Wood Oval Conference Tables & Bases       Tables       Furniture     9,917.64     -2,876.12             -29.00             28.00
+             Bush Advantage Collection Racetrack Conference Table       Tables       Furniture     9,544.73     -1,934.40             -20.27             35.00
+                        GBC DocuBind P400 Electric Binding System      Binders Office Supplies    17,965.07     -1,878.17             -10.45             45.00
+            Cisco TelePresence System EX90 Videoconferencing Unit     Machines      Technology    22,638.48     -1,811.08              -8.00             50.00
+               Martin Yale Chadless Opener Electric Letter Opener     Supplies Office Supplies    16,656.20     -1,299.18              -7.80             10.00
+                                     Balt Solid Wood Round Tables       Tables       Furniture     6,518.75     -1,201.06             -18.42             20.00
+BoxOffice By Design Rectangular and Half-Moon Meeting Room Tables       Tables       Furniture     1,706.25     -1,148.44             -67.31             48.33
+
+  [10 rows]
+
+=================================================================
+  Q4 - CATEGORY AND SUB-CATEGORY PERFORMANCE
+=================================================================
+       category sub_category  total_sales  total_profit  profit_margin_pct  avg_discount_pct  total_orders  loss_orders
+      Furniture       Chairs   328,449.10     26,590.17               8.10             17.02           617          255
+      Furniture  Furnishings    91,705.16     13,059.14              14.24             13.83           957          176
+      Furniture    Bookcases   114,880.00     -3,472.56              -3.02             21.11           228          111
+      Furniture       Tables   206,965.53    -17,725.48              -8.56             26.13           319          205
+Office Supplies        Paper    78,479.21     34,053.57              43.39              7.49          1370            0
+Office Supplies      Binders   203,412.73     30,221.76              14.86             37.23          1523          613
+Office Supplies      Storage   223,843.61     21,278.83               9.51              7.47           846          185
+Office Supplies   Appliances   107,532.16     18,138.01              16.87             16.65           466           67
+Office Supplies    Envelopes    16,476.40      6,964.18              42.27              8.03           254            0
+Office Supplies          Art    27,118.79      6,527.79              24.07              7.49           796            0
+Office Supplies       Labels    12,486.31      5,546.25              44.42              6.87           364            0
+Office Supplies    Fasteners     3,024.28        949.52              31.40              8.20           217           17
+Office Supplies     Supplies    46,673.54     -1,189.10              -2.55              7.68           190           33
+     Technology      Copiers   149,528.03     55,617.82              37.20             16.18            68            0
+     Technology       Phones   330,007.05     44,515.73              13.49             15.46           889          138
+     Technology  Accessories   167,380.32     41,936.64              25.05              7.85           775           92
+     Technology     Machines   189,238.63      3,384.76               1.79             30.61           115           44
+
+  [17 rows]
+
+=================================================================
+  Q5 - REGIONAL PERFORMANCE BY STATE
+=================================================================
+ region                state  total_sales  total_profit  profit_margin_pct  unique_customers  avg_discount_pct
+Central             Michigan    76,269.61     24,463.19              32.07               106              0.71
+Central              Indiana    53,555.36     18,382.94              34.33                70              0.00
+Central            Minnesota    29,863.15     10,823.19              36.24                42              0.00
+Central            Wisconsin    32,114.61      8,401.80              26.16                52              0.00
+Central             Missouri    22,205.15      6,436.21              28.99                28              0.00
+Central             Oklahoma    19,683.39      4,853.96              24.66                34              0.00
+Central             Nebraska     7,464.93      2,037.09              27.29                23              0.00
+Central                 Iowa     4,579.76      1,183.81              25.85                17              0.00
+Central               Kansas     2,914.31        836.44              28.70                14              0.00
+Central         South Dakota     1,315.56        394.83              30.01                 5              0.00
+Central         North Dakota       919.91        230.15              25.02                 2              0.00
+Central             Illinois    80,166.10    -12,607.89             -15.73               237             39.00
+Central                Texas   170,188.05    -25,729.36             -15.12               370             37.02
+   East             New York   310,876.27     74,038.55              23.82               415              5.53
+   East             Delaware    27,451.07      9,977.37              36.35                43              0.63
+   East           New Jersey    35,764.31      9,772.91              27.33                61              0.46
+   East         Rhode Island    22,627.96      7,285.63              32.20                25              2.14
+   East             Maryland    23,705.52      7,031.18              29.66                45              0.57
+   East        Massachusetts    28,634.43      6,785.50              23.70                62              1.56
+   East          Connecticut    13,384.36      3,511.49              26.24                43              0.73
+   East              Vermont     8,929.37      2,244.98              25.14                 5              0.00
+   East        New Hampshire     7,292.52      1,706.50              23.40                17              1.11
+   East District of Columbia     2,865.02      1,059.59              36.98                 4              0.00
+   East                Maine     1,270.53        454.49              35.77                 3              0.00
+   East        West Virginia     1,209.82        185.92              15.37                 2              7.50
+   East         Pennsylvania   116,511.91    -15,559.96             -13.35               257             32.86
+   East                 Ohio    78,258.14    -16,971.38             -21.69               202             32.49
+  South             Virginia    70,636.72     18,597.95              26.33               107              0.00
+  South              Georgia    49,095.84     16,250.04              33.10                83              0.00
+  South             Kentucky    36,591.75     11,199.70              30.61                58              0.00
+  South              Alabama    19,510.64      5,786.83              29.66                34              0.00
+  South             Arkansas    11,678.13      4,008.69              34.33                27              0.00
+  South          Mississippi    10,771.34      3,172.98              29.46                25              0.00
+  South            Louisiana     9,217.03      2,196.10              23.83                21              0.00
+  South       South Carolina     8,481.71      1,769.06              20.86                19              0.00
+  South              Florida    89,473.71     -3,399.30              -3.80               181             29.93
+  South            Tennessee    30,661.87     -5,341.69             -17.42                84             29.13
+  South       North Carolina    55,603.16     -7,490.91             -13.47               122             28.35
+   West           California   457,687.63     76,381.39              16.69               577              7.28
+   West           Washington   138,641.27     33,402.65              24.09               224              6.40
+   West               Nevada    16,729.10      3,316.77              19.83                23              6.15
+   West                 Utah    11,220.06      2,546.53              22.70                26              6.04
+   West              Montana     5,589.35      1,833.33              32.80                 8              6.67
+   West           New Mexico     4,783.52      1,157.12              24.19                22              5.95
+   West                Idaho     4,382.49        826.72              18.86                11              8.57
+   West              Wyoming     1,603.14        100.20               6.25                 1             20.00
+   West               Oregon    17,431.15     -1,190.47              -6.83                51             28.87
+   West              Arizona    35,282.00     -3,427.92              -9.72               100             30.36
+   West             Colorado    32,108.12     -6,527.86             -20.33                75             31.65
+
+  [49 rows]
+
+=================================================================
+  Q6 - DISCOUNT THRESHOLD ANALYSIS
+=================================================================
+  discount_class  avg_discount_pct  total_orders  total_sales  total_profit  avg_profit_margin_pct  loss_orders  loss_rate_pct
+     No Discount              0.00          4798 1,087,908.47    320,987.60                  29.51           30           0.60
+     Low (<=10%)             10.00            94    54,369.35      9,029.18                  16.61            4           4.30
+ Medium (11-20%)             19.93          3709   792,152.89     91,756.30                  11.58          541          14.60
+   High (21-30%)             30.00           227   103,226.65    -10,369.28                 -10.05          221          97.40
+Very High (>30%)             63.84          1166   259,543.49   -125,006.78                 -48.16         1140          97.80
+
+  [5 rows]
+
+=================================================================
+  Q7 - YEARLY SALES AND PROFIT TREND
+=================================================================
+ order_year  total_sales  total_profit  profit_margin_pct  total_orders  avg_discount_pct
+       2015   484,247.50     49,543.97              10.23           969             15.83
+       2016   470,532.51     61,618.60              13.10          1038             15.56
+       2017   609,205.60     81,795.17              13.43          1315             15.47
+       2018   733,215.26     93,439.27              12.74          1687             15.65
+
+  [4 rows]
+
+=================================================================
+  Q8 - CUSTOMER SEGMENT ANALYSIS
+=================================================================
+    segment  unique_customers  total_orders  total_sales  total_profit  profit_margin_pct  avg_revenue_per_customer
+   Consumer               409          2586 1,161,401.34    134,119.21              11.55                  2,839.61
+  Corporate               236          1514   706,146.37     91,979.13              13.03                  2,992.15
+Home Office               148           909   429,653.15     60,298.68              14.03                  2,903.06
+
+  [3 rows]
+
+=================================================================
+  Q9 - SHIPPING MODE PROFITABILITY
+=================================================================
+     ship_mode  total_orders  avg_shipping_days  total_sales  total_profit  profit_margin_pct
+      Same Day           543               0.00   128,363.13     15,891.76              12.38
+   First Class          1538               2.20   351,428.42     48,969.84              13.93
+  Second Class          1945               3.20   459,193.57     57,446.64              12.51
+Standard Class          5968               5.00 1,358,215.74    164,088.79              12.08
+
+  [4 rows]
+
+=================================================================
+  Q10a - TOP 10 STATES BY PROFIT
+=================================================================
+     state  region  total_sales  total_profit  profit_margin_pct
+California    West   457,687.63     76,381.39              16.69
+  New York    East   310,876.27     74,038.55              23.82
+Washington    West   138,641.27     33,402.65              24.09
+  Michigan Central    76,269.61     24,463.19              32.07
+  Virginia   South    70,636.72     18,597.95              26.33
+   Indiana Central    53,555.36     18,382.94              34.33
+   Georgia   South    49,095.84     16,250.04              33.10
+  Kentucky   South    36,591.75     11,199.70              30.61
+ Minnesota Central    29,863.15     10,823.19              36.24
+  Delaware    East    27,451.07      9,977.37              36.35
+
+  [10 rows]
+
+=================================================================
+  Q10b - BOTTOM 10 LOSS STATES
+=================================================================
+         state  region  total_sales  total_profit  profit_margin_pct
+         Texas Central   170,188.05    -25,729.36             -15.12
+          Ohio    East    78,258.14    -16,971.38             -21.69
+  Pennsylvania    East   116,511.91    -15,559.96             -13.35
+      Illinois Central    80,166.10    -12,607.89             -15.73
+North Carolina   South    55,603.16     -7,490.91             -13.47
+      Colorado    West    32,108.12     -6,527.86             -20.33
+     Tennessee   South    30,661.87     -5,341.69             -17.42
+       Arizona    West    35,282.00     -3,427.92              -9.72
+       Florida   South    89,473.71     -3,399.30              -3.80
+        Oregon    West    17,431.15     -1,190.47              -6.83
+
+  [10 rows]
